@@ -1,6 +1,6 @@
 {
   "name": "@yinshuangxi/yinx-cli",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "description": "子归云工具箱-你想要的都在这",
   "main": "dist/index.js",
   "type": "module",
