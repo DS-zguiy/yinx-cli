@@ -8,7 +8,11 @@
       "Bash(timeout 2 node:*)",
       "Bash(npm ls:*)",
       "Bash(timeout 1 node:*)",
-      "Bash(node -e:*)"
+      "Bash(node -e:*)",
+      "Bash(node --check:*)",
+      "Bash(npm search:*)",
+      "Bash(mkdir:*)",
+      "Bash(./bin/assimp.exe:*)"
     ]
   }
 }
