@@ -1,7 +1,7 @@
 {
   "name": "@yinshuangxi/yinx-cli",
-  "version": "1.0.2",
-  "description": "游戏资源工具箱 - KTX2纹理压缩、模型压缩等",
+  "version": "1.0.3",
+  "description": "子归云工具箱-你想要的都在这",
   "main": "dist/index.js",
   "type": "module",
   "scripts": {
