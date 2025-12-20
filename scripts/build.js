@@ -12,7 +12,9 @@ const distDir = path.join(rootDir, "dist");
 const copyTargets = [
   { from: path.join(rootDir, "index.js"), to: path.join(distDir, "index.js") },
   { from: path.join(rootDir, "lib"), to: path.join(distDir, "lib") },
-  { from: path.join(rootDir, "bin"), to: path.join(distDir, "bin") }
+  { from: path.join(rootDir, "bin"), to: path.join(distDir, "bin") },
+  { from: path.join(rootDir, "package.json"), to: path.join(distDir, "package.json") },
+  { from: path.join(rootDir, "Readme.md"), to: path.join(distDir, "Readme.md") }
 ];
 
 async function main() {

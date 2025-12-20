@@ -12,7 +12,10 @@
       "Bash(node --check:*)",
       "Bash(npm search:*)",
       "Bash(mkdir:*)",
-      "Bash(./bin/assimp.exe:*)"
+      "Bash(./bin/assimp.exe:*)",
+      "Bash(npm run build)",
+      "Bash(node:*)",
+      "Bash(npm uninstall:*)"
     ]
   }
 }
