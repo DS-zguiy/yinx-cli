@@ -20,7 +20,8 @@
       "Bash(for dir in gltf ktx2 model scaffold)",
       "Bash(do cp lib/$dir/*.js lib/plugins/$dir/)",
       "Bash(done)",
-      "Bash(timeout 3 node:*)"
+      "Bash(timeout 3 node:*)",
+      "Bash(find:*)"
     ]
   }
 }
